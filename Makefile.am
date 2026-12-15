@@ -41,6 +41,7 @@ EXTRA_DIST = Makefile.unix \
              win32/VS2015/opusdec.vcxproj \
              win32/VS2015/opusdec.vcxproj.filters \
              win32/VS2015/opusenc.vcxproj \
+             win32/VS2015/opusenc.longpath.manifest \
              win32/VS2015/opusenc.vcxproj.filters \
              win32/VS2015/opusinfo.vcxproj \
              win32/VS2015/opusinfo.vcxproj.filters \
